@@ -81,3 +81,14 @@ English: Generation Act is an AI-assisted document automation web application th
 ## Автоматический выбор портов
 
 Если стандартные порты (3000 для frontend, 8001 для backend) заняты, скрипт запуска автоматически найдет следующие свободные порты и корректно настроит проксирование запросов от frontend к backend.
+
+## Additional screenshots / Дополнительные экраны
+Рабочие финансовые сведения и реквизиты скрыты. / Business records and financial values are redacted.
+
+![UPD register](portfolio-upd-register.jpg)
+
+![Profit calculation](portfolio-profit.jpg)
+
+![Supplier requests](portfolio-requests.jpg)
+
+[All projects / Все проекты](https://github.com/Vitalii-kripto/ai-developer-portfolio)
